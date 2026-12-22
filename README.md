@@ -14,10 +14,12 @@ The dataset covers four study areas on the Chinese Loess Plateau:
 
 | Sheet name | Study area | Chinese name |
 |---|---|---|
+| ZZ | Zizhou | 子洲 |
+| WQ | Wuqi | 吴起 |
 | AS | Ansai | 安塞 |
 | JX | Jixian | 吉县 |
-| WQ | Wuqi | 吴起 |
-| ZZ | Zizhou | 子洲 |
+
+
 
 Each worksheet contains data for individual gully-system watersheds within the corresponding study area.
 
@@ -27,10 +29,12 @@ Each worksheet contains data for individual gully-system watersheds within the c
 
 The Excel workbook contains four worksheets:
 
+- `ZZ`: Zizhou study area
+- `WQ`: Wuqi study area
 - `AS`: Ansai study area
 - `JX`: Jixian study area
-- `WQ`: Wuqi study area
-- `ZZ`: Zizhou study area
+
+
 
 Each row represents one gully-system watershed.
 
@@ -41,10 +45,8 @@ Each row represents one gully-system watershed.
 | `NAME` | Name or identifier of the gully-system watershed | — |
 | `STRAHLER STREAM ORDER` | Strahler stream order of the gully-system watershed | — |
 | `SSI` | Hypsometric integral, representing the distribution of elevation within the watershed | Dimensionless |
-| `EXPENSION_AREA` | Annual gully expansion area | m² yr⁻¹ |
-| `L_GBL` | Length of the gully boundary within the watershed | m |
 | `Rg` | gully areal expansion rate per unit boundary length | m yr⁻¹ |
-| `GULLY_WATERSHED_AREA` | gully-system watershed area | m² |
+| `GULLY-SYSTEM_WATERSHED_AREA` | gully-system watershed area | m² |
 
 **Notes:**
 - The original field names are retained in the Excel file to ensure consistency with the data used in the associated study.
