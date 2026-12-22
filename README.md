@@ -43,7 +43,7 @@ Each row represents one gully-system watershed.
 | `SSI` | Hypsometric integral, representing the distribution of elevation within the watershed | Dimensionless |
 | `EXPENSION_AREA` | Annual gully expansion area | m² yr⁻¹ |
 | `L_GBL` | Length of the gully boundary within the watershed | m |
-| `Rg` | gully areal expansion rate per unit boundary length | m² m⁻¹ yr⁻¹ |
+| `Rg` | gully areal expansion rate per unit boundary length | m yr⁻¹ |
 | `GULLY_WATERSHED_AREA` | gully-system watershed area | m² |
 
 **Notes:**
@@ -62,7 +62,7 @@ These data are intended to support research on:
 
 If you use these data, please cite the associated research article:
 
-Lu J, Xu J, Xia Y, et al. Scale-dependent applicability of the hypsometric integral for assessing gully-system watershed development: Evidence from long-term gully expansion in the Loess Plateau, China, 2027.
+Lu J, Xu J, Xia Y, et al. Scale-dependent applicability of the hypsometric integral for assessing gully-system watershed development: Evidence from long-term gully expansion in the Loess Plateau, China. (In review)
 
 Please also acknowledge this data repository in any publications or presentations using the dataset.
 
